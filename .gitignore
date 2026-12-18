@@ -34,3 +34,4 @@ frontend/dist/
 # Не исключаем uploads, пока не проверим его содержимое
 # Do not upload database credentials
 backend/src/main/resources/application.properties
+**/application.properties
