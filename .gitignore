@@ -1,0 +1,36 @@
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Java / Maven
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Backend
+backend/target/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Uploads
+# Не исключаем uploads, пока не проверим его содержимое
+# Do not upload database credentials
+backend/src/main/resources/application.properties
